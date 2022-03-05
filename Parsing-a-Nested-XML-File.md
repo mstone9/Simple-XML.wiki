@@ -58,7 +58,7 @@ Here is the data from the XML file we are trying to read from:
 
 If you noticed, there is only one nested element within the XML file:
 
-```
+```XML
 <image>
 	<url>https://weather.gov/images/xml_logo.gif</url>
 	<title>NOAA's National Weather Service</title>
@@ -68,7 +68,7 @@ If you noticed, there is only one nested element within the XML file:
 
 You must create an additional class to read the image information.  This bit of code from the example program lays out the additional class needed:
 
-```
+```Java
 class Image{
     @Element
     private String url;
