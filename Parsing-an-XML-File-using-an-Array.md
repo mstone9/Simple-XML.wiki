@@ -57,3 +57,5 @@ class State{
     @Element(required = false)
     private String facebook_url;
 ```
+
+The XML file can be found [here](https://civilserviceusa.github.io/us-states/data/states.xml).
