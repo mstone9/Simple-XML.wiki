@@ -76,4 +76,4 @@ class State{
     @Element(required = false)
     private String facebook_url;
 ```
-In order to further explain this, I will zoom in on one state array.
+In order to further explain this, I will zoom in on one state array.  If you look in the XML file, you can find the state of Alabama.  Within the state of Alabama, there are various attributes within, including its date of admission to the union, its capital city, and its population.  One State Object array stores all attributes within the Alabama element.  The parcer then looks at the next state (Alaska), finds its attributes, and stores that in another array.  Once the document 
