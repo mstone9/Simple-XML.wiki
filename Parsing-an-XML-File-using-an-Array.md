@@ -12,10 +12,10 @@ class States{
 
     public Object[] getStates(){return states.toArray();}
 }
-```Java
+```
 
 State class:
-```
+```Java
 @Root
 class State{
     @Element
