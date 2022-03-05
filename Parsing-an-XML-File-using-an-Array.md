@@ -18,42 +18,61 @@ State class:
 ```Java
 @Root
 class State{
+
     @Element
     private String state;
+
     @Element
     private String slug;
+
     @Element
     private String code;
+
     @Element
     private String nickname;
+
     @Element
     private String website;
+
     @Element
     private String admission_date;
+
     @Element
     private int admission_number;
+
     @Element
     private String capital_city;
+
     @Element
     private String capital_url;
+
     @Element
     private int population;
+
     @Element
     private int population_rank;
+
     @Element
     private String constitution_url;
+
     @Element
     private String state_flag_url;
+
     @Element
     private String state_seal_url;
+
     @Element
     private String map_image_url;
+
     @Element
     private String landscape_background_url;
+
     @Element
     private String skyline_background_url;
+
     @Element(required = false)
     private String twitter_url;
+
     @Element(required = false)
     private String facebook_url;
 ```
