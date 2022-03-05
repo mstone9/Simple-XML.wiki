@@ -1,4 +1,4 @@
-Parsing an XML file using an array is a bit more tricky than the previous two examples.  The most tricky aspect is knowing how each array
+Parsing an XML file using an array is a bit more tricky than the previous two examples.  In order
 
 [Here](https://github.com/mstone9/Simple-XML/blob/main/src/main/java/edu/missouriwestern/csc346/ArrayUseCase.java) is the use case example for parsing an XML file using an array.  In this example, we create a States class that stores a State object as an arraylist.  Each State object stores information for one individual state, and all of its various attributes.  
 
