@@ -4,7 +4,7 @@ Parsing an XML file using an array is a bit more tricky than the previous two ex
 
 States class:
 
-```
+```Java
 @Root
 class States{
     @ElementList(inline = true)
@@ -12,7 +12,7 @@ class States{
 
     public Object[] getStates(){return states.toArray();}
 }
-```
+```Java
 
 State class:
 ```
