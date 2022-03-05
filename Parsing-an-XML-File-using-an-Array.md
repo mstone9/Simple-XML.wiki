@@ -76,4 +76,4 @@ class State{
     @Element(required = false)
     private String facebook_url;
 ```
-
+In order to further explain this, I will zoom in on one state array.
