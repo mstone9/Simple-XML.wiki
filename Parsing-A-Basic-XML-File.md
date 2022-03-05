@@ -15,7 +15,7 @@ The XML file known as woz.xml goes as follows:
 The goal of the simple use case is to parse out the host, the port, the user, and the passwords hint.
 
 ## The Main Line
-```
+```Java
 public class SimpleUseCase {
     public static void main(String[] args) throws Exception {
         Serializer serializer = new Persister();
@@ -24,7 +24,7 @@ public class SimpleUseCase {
         System.out.println(credentials.toString());
     }
 }
-```
+```Java
 ## The Credentials Class
 
 ```
