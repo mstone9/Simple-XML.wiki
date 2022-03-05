@@ -1,5 +1,6 @@
 The basic XML file program creates a Credentials (super class) and Password class.  The Credentials class stores information pertaining to the credentials information located in the XML file.  The Credentials class stores the host, port, user and password information.  The Password class produces a hint attribute that hints at the password inside of the credentials object. The Main class creates a Serializer object, a File object and a Credentials object.
    
+## The XML File To Parse
 The XML file known as woz.xml goes as follows:
 
    ```XML
@@ -12,3 +13,5 @@ The XML file known as woz.xml goes as follows:
 </credentials>
    ```
 The goal of the simple use case is to parse out the host, the port, the user, and the passwords hint.
+
+## The Main Line
