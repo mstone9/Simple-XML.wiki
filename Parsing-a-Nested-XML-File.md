@@ -1,98 +1,9 @@
-The Nested use case is very similar to the basic use case.  The attributes are parsed using the Persister serialization object.  The main difference is the class hierarchy and depth. If one wants to have nested attributes within an XML file, then one would need a class hierarchy that reflects the structure.  Here is a simple example of what I'm trying to say:
-
-```
-public class NestedUseCase {
-    public static void main(String[] args) {
-        Serializer serializer = new Persister();
-
-        try{
-            URL url = new URL("https://w1.weather.gov/xml/current_obs/KSTJ.xml");
-            BufferedReader in = new BufferedReader(new InputStreamReader(url.openStream()));
-
-            Weather weather = serializer.read(Weather.class, in);
-            in.close();
+The Nested use case is very similar to the basic use case.  The attributes are parsed using the Persister serialization object.  The main difference is the class hierarchy. If one wants to have nested attributes within an XML file, then one would need a class hierarchy that reflects the structure.  [Here](https://github.com/mstone9/Simple-XML/blob/main/src/main/java/edu/missouriwestern/csc346/NestedUseCase.java) is an example of deserializing a nested XML file.  
 
 
-            System.out.println(weather.toString());
-        }catch(Exception e){
-            System.out.println("Exception: " + e.getMessage());
-            System.out.println("Cause: " + e.getCause());
-        }
-    }
-}
 
-@Root(strict = false, name="curent_observation")
-class Weather{
-    @Attribute
-    private double version;
 
-    @Element
-    private String credit;
-    @Element
-    private String credit_URL;
-    @Element
-    private Image image;
-    @Element
-    private String location;
-    @Element
-    private String station_id;
-    @Element
-    private String observation_time;
-    @Element
-    private String observation_time_rfc822;
-    @Element
-    private String weather;
-    @Element
-    private double temp_f;
-    @Element
-    private double temp_c;
-
-    public double getVersion(){return version;}
-    public String getCredit(){return credit;}
-    public String getCredit_URL(){return credit_URL;}
-    public String getImageUrl(){return image.getUrl();}
-    public String getImageTitle(){return image.getTitle();}
-    public String getImageLink(){return image.getLink();}
-    public String getLocation(){return location;}
-    public String getStation_id(){return station_id;}
-    public String getObservation_time(){return observation_time;}
-    public String getObservation_time_rfc822(){return observation_time_rfc822;}
-    public String getWeather(){return weather;}
-    public double getTemp_f(){return temp_f;}
-    public double getTemp_c(){return temp_c;}
-
-    @Override
-    public String toString(){
-        return "Weather{" +
-                "version=" + version +
-                ", credit='" + credit + '\n' +
-                ", credit_URL='" + credit_URL + '\n' +
-                ", image=" + image +
-                ", location='" + location + '\n' +
-                ", station_id='" + station_id + '\n' +
-                ", observation_time='" + observation_time + '\n' +
-                ", observation_time_rfc822='" + observation_time_rfc822 + '\n' +
-                ", weather='" + weather + '\n' +
-                ", temp_f=" + temp_f +
-                ", temp_c=" + temp_c +
-                '}';
-    }
-}
-
-class Image{
-    @Element
-    private String url;
-    @Element
-    private String title;
-    @Element
-    private String link;
-
-    public String getUrl(){return url;}
-    public String getTitle(){return title;}
-    public String getLink(){return link;}
-}
-```
-
+Here is the data from the XML file we are trying to read from:
 ```
 <?xml version="1.0" encoding="ISO-8859-1"?> 
 <?xml-stylesheet href="latest_ob.xsl" type="text/xsl"?>
@@ -145,5 +56,24 @@ class Image{
 </current_observation>
 ```
 
+If you noticed, there is only one nested element within the XML file:
 
+```
+<image>
+	<url>https://weather.gov/images/xml_logo.gif</url>
+	<title>NOAA's National Weather Service</title>
+	<link>https://www.weather.gov</link>
+</image>
+```
 
+You must create an additional class to read the image information.  This bit of code from the example program lays out the additional class needed:
+
+```
+class Image{
+    @Element
+    private String url;
+    @Element
+    private String title;
+    @Element
+    private String link;
+```
