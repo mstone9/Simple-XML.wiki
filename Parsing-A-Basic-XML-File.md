@@ -24,10 +24,10 @@ public class SimpleUseCase {
         System.out.println(credentials.toString());
     }
 }
-```Java
+```
 ## The Credentials Class
 
-```
+```Java
 @Root
 class Credentials{
 
