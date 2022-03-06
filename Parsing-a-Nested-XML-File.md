@@ -59,6 +59,7 @@ Here is the data from the XML file we are trying to read from:
 
 If you noticed, there is only one nested element within the XML file:
 
+##Nested XML Elements
 ```XML
 <image>
 	<url>https://weather.gov/images/xml_logo.gif</url>
