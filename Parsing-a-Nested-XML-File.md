@@ -98,3 +98,31 @@ class Image{
     public String getLink(){return link;}
 }//End of Image.class
 ```
+
+## Main Method 
+public class NestedUseCase {
+    public static void main(String[] args) {
+        //We start off by creating a Persister.
+        Serializer serializer = new Persister();
+
+        try{
+            //We create a URL object and have it as the URL we want to grab from.
+            URL url = new URL("https://w1.weather.gov/xml/current_obs/KSTJ.xml");
+
+            //We then use a BufferedReader open the URL stream and grab the XML file from the URL.
+            BufferedReader in = new BufferedReader(new InputStreamReader(url.openStream()));
+
+            //We then create the Weather object and use the serializer to read the BufferedReader and convert
+            //the incoming XML file to the Weather object.
+            Weather weather = serializer.read(Weather.class, in);
+            in.close();
+
+            System.out.println(weather.toString());
+        }catch(Exception e){
+            //In case we are unable to grab the URL, we then have to have an exception.
+            System.out.println("Exception: " + e.getMessage());
+            System.out.println("Cause: " + e.getCause());
+            System.exit(1);
+        }
+    }
+}
