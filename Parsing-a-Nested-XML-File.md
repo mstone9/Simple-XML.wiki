@@ -100,6 +100,7 @@ class Image{
 ```
 
 ## Main Method 
+```
 public class NestedUseCase {
     public static void main(String[] args) {
         //We start off by creating a Persister.
@@ -126,3 +127,4 @@ public class NestedUseCase {
         }
     }
 }
+```
