@@ -2,7 +2,7 @@ Parsing an XML file using an array is a bit more tricky than the previous two ex
 
 [Here](https://github.com/mstone9/Simple-XML/blob/main/src/main/java/edu/missouriwestern/csc346/ArrayUseCase.java) is the use case example for parsing an XML file using an array.  In this example, we create a States class that stores a State object as an arraylist.  Each State object stores information for one individual state, and all of its various attributes.  The [XML file](https://civilserviceusa.github.io/us-states/data/states.xml) can be found here.
 
-States class:
+## States class:
 
 ```Java
 /**
@@ -18,7 +18,7 @@ class States{
 }//End of States Class
 ```
 
-State class:
+## State class:
 ```Java
 /**
  * This class serves to be the actual object for the state, grabbing each element from the states.
