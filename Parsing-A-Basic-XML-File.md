@@ -77,7 +77,7 @@ class Credentials{
 
 }
 ```
-The Password Class:
+## The Password Class:
 ```
 @Root
 class Password{
