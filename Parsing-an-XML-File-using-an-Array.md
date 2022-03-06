@@ -5,74 +5,100 @@ Parsing an XML file using an array is a bit more tricky than the previous two ex
 States class:
 
 ```Java
+/**
+ * This class serves as the ArrayList for the 50 states, which will grab each element from the array and turn
+ * each state into an object.
+ */
 @Root
 class States{
     @ElementList(inline = true)
     private ArrayList<State> states;
 
     public Object[] getStates(){return states.toArray();}
-}
+}//End of States Class
 ```
 
 State class:
 ```Java
+/**
+ * This class serves to be the actual object for the state, grabbing each element from the states.
+ */
 @Root
 class State{
 
+    //We grab the state element
     @Element
     private String state;
 
+    //We grab the slug element
     @Element
     private String slug;
 
+    //We grab the code element
     @Element
     private String code;
 
+    //We grab the nickname element
     @Element
     private String nickname;
 
+    //We grab the website element
     @Element
     private String website;
 
+    //We grab the admission_date element
     @Element
     private String admission_date;
 
+    //We grab the admission_number element
     @Element
     private int admission_number;
 
+    //We grab the capital_city element
     @Element
     private String capital_city;
 
+    //We grab the capital_url element
     @Element
     private String capital_url;
 
+    //We grab the population element
     @Element
     private int population;
 
+    //We grab the population_rank element
     @Element
     private int population_rank;
 
+    //We grab the constitution_url element
     @Element
     private String constitution_url;
 
+    //We grab the state_flag_url element
     @Element
     private String state_flag_url;
 
+    //We grab the state_seal_url element
     @Element
     private String state_seal_url;
 
+    //We grab the map_image_url element
     @Element
     private String map_image_url;
 
+    //We grab the landscape_background element
     @Element
     private String landscape_background_url;
 
+    //We grab the skyline_background element
     @Element
     private String skyline_background_url;
 
+    //We grab the twitter_url element
     @Element(required = false)
     private String twitter_url;
 
+    //We grab the facebook_url element
     @Element(required = false)
     private String facebook_url;
 ```
