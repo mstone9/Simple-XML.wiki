@@ -98,6 +98,7 @@ class Image{
     public String getLink(){return link;}
 }//End of Image.class
 ```
+In this example, we read the data from XML using an actual webpage:
 
 ## Main Method 
 ```
