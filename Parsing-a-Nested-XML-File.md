@@ -69,11 +69,29 @@ If you noticed, there is only one nested element within the XML file:
 You must create an additional class to read the image information.  This bit of code from the example program lays out the additional class needed:
 
 ```Java
+
+/**
+ * This class serves to grab the various nested elements from the image element.
+ */
 class Image{
+
+    //We grab the url element
     @Element
     private String url;
+
+    //We grab the title element
     @Element
     private String title;
+
+    //We grab the link element
     @Element
     private String link;
+
+    //We set getters for each variable in the object.
+    public String getUrl(){return url;}
+
+    public String getTitle(){return title;}
+
+    public String getLink(){return link;}
+}//End of Image.class
 ```
