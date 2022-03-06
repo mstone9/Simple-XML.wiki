@@ -70,6 +70,7 @@ If you noticed, there is only one nested attribute within the XML file:
 
 You must create an additional class to read the image information.  This bit of code from the example program lays out the additional class needed:
 
+## Image Class
 ```Java
 
 /**
