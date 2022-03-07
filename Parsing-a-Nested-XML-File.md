@@ -57,9 +57,9 @@ Here is the data from the XML file we are trying to read from:
 </current_observation>
 ```
 
-If you noticed, there is only one nested attribute within the XML file:
+If you noticed, there is only one nested element within the XML file:
 
-## Nested XML Attributes
+## Nested XML Elements
 ```XML
 <image>
 	<url>https://weather.gov/images/xml_logo.gif</url>
