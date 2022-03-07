@@ -123,6 +123,7 @@ class State{
             System.out.println("Cause: " + e.getCause());
             System.exit(1);
         }
+    }
 }
 ```
 In order to further explain this, I will zoom in on one state from the array.  If you look in the XML file, you can find the state of Alabama.  Within the state of Alabama, there are various attributes within, including its date of admission to the union, its capital city, and its population.  One State Object array stores all attributes within the Alabama element.  The parcer then looks at the next state (Alaska), finds its attributes, and stores that in the array.  Once the parcer reaches the end of the XML file, it no longer creates variables inside of the array.  Once the final state's attributes are stored in the array, the main line prints out the array.
