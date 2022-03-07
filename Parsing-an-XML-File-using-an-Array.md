@@ -102,4 +102,27 @@ class State{
     @Element(required = false)
     private String facebook_url;
 ```
+## Main Method:
+```Java
+ public static void main(String[] args){
+        try{
+            //We start off by creating the Persister.
+            Serializer serializer = new Persister();
+
+            //We then grab from the source "states.xml"
+            File file = new File("states.xml");
+
+            //We then create a States object, and use the serializer to read from the file, which will then
+            //create the array of states and put the elements into that array.
+            States states = serializer.read(States.class, file);
+
+            System.out.println(Arrays.toString(states.getStates()));
+        }catch(Exception e){
+            //In case we are unable to grab from the XML file, we have to throw an exception
+            System.out.println("Exception: " + e.getMessage());
+            System.out.println("Cause: " + e.getCause());
+            System.exit(1);
+        }
+}
+```
 In order to further explain this, I will zoom in on one state from the array.  If you look in the XML file, you can find the state of Alabama.  Within the state of Alabama, there are various attributes within, including its date of admission to the union, its capital city, and its population.  One State Object array stores all attributes within the Alabama element.  The parcer then looks at the next state (Alaska), finds its attributes, and stores that in the array.  Once the parcer reaches the end of the XML file, it no longer creates variables inside of the array.  Once the final state's attributes are stored in the array, the main line prints out the array.
