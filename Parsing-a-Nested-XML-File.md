@@ -103,7 +103,7 @@ Like the basic XML file example, we need a class that reads in the different ele
 
 ## Weather Class:
 
-```
+```Java
 @Root(strict = false, name="current_observation")
 class Weather{
 
@@ -155,7 +155,7 @@ class Weather{
 In this example, we read the data from XML using an actual webpage:
 
 ## Main Method 
-```
+```Java
 public class NestedUseCase {
     public static void main(String[] args) {
         //We start off by creating a Persister.
