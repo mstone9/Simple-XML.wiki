@@ -98,6 +98,60 @@ class Image{
     public String getLink(){return link;}
 }//End of Image.class
 ```
+
+Like the basic XML file example, we need a class that reads in the different elements from the XML file:
+
+## Weather Class:
+
+```
+@Root(strict = false, name="current_observation")
+class Weather{
+
+    //We grab the version attribute from the root.
+    @Attribute
+    private double version;
+
+    //We grab the credit element
+    @Element
+    private String credit;
+
+    //We grab the credit_URL element
+    @Element
+    private String credit_URL;
+
+    //We grab the image element, which will be given its own object.
+    @Element
+    private Image image;
+
+    //We grab the location element
+    @Element
+    private String location;
+
+    //We grab the station_id element
+    @Element
+    private String station_id;
+
+    //We grab the observation_time
+    @Element
+    private String observation_time;
+
+    //We grab the observation_time_rfc822
+    @Element
+    private String observation_time_rfc822;
+
+    //We grab the weather element
+    @Element
+    private String weather;
+
+    //We grab the temp_f element
+    @Element
+    private double temp_f;
+
+    //We grab the temp_c element
+    @Element
+    private double temp_c;
+
+```
 In this example, we read the data from XML using an actual webpage:
 
 ## Main Method 
