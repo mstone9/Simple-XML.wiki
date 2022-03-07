@@ -1,4 +1,4 @@
-The Nested use case is very similar to the basic use case.  The attributes are parsed using the Persister serialization object.  The main difference is the class hierarchy. If one wants to have nested attributes within an XML file, then one would need a class hierarchy that reflects the structure.  [Here](https://github.com/mstone9/Simple-XML/blob/main/src/main/java/edu/missouriwestern/csc346/NestedUseCase.java) is an example of deserializing a nested XML file.  
+The Nested use case is very similar to the basic use case.  The elements are parsed using the Persister serialization object.  The main difference is the class hierarchy. If one wants to have nested attributes within an XML file, then one would need a class hierarchy that reflects the structure.  [Here](https://github.com/mstone9/Simple-XML/blob/main/src/main/java/edu/missouriwestern/csc346/NestedUseCase.java) is an example of deserializing a nested XML file.  
 
 
 
