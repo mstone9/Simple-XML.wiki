@@ -14,6 +14,22 @@ Maven is a software tool used for Java project management and build automation. 
 ## The Persister
 In order to parse data from any file, you need a Persister.  See the Persister class [here](http://simple.sourceforge.net/download/stream/doc/javadoc/org/simpleframework/xml/core/Persister.html).  Through the Persister class functionality, you can both serialize and deserialize an object.  See the basic XML File use case on how to [deserialize](https://github.com/mstone9/Simple-XML/blob/main/src/main/java/edu/missouriwestern/csc346/SimpleUseCase.java) a serialized object.
 
+## Elements Within XML File
+We need to explain how the Persister reads elements within an XML file.  You need to create a class that lays out what the elements are.  You do this by creating a @Root tag before defining your class, and creating @Element tags before each of your variables.  Here's an example:
+
+```Java
+@Root
+class State{
+
+    //We grab the state element
+    @Element
+    private String state;
+
+    //We grab the nickname element
+    @Element
+    private String nickname;
+```
+
 Here's an example of creating a Persister to read an XML file.  The method uses the Serializer class to read the information stored within the XML file, and stores the information in a Credentials object.  
    
    ```Java
