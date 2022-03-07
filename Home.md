@@ -25,9 +25,25 @@ class State{
     @Element
     private String state;
 
+    //We grab the slug element
+    @Element
+    private String slug;
+
+    //We grab the code element
+    @Element
+    private String code;
+
     //We grab the nickname element
     @Element
     private String nickname;
+```
+
+```XML
+<state>
+<state>Alabama</state>
+<slug>alabama</slug>
+<code>AL</code>
+<nickname>Yellowhammer State</nickname>
 ```
 
 Here's an example of creating a Persister to read an XML file.  The method uses the Serializer class to read the information stored within the XML file, and stores the information in a Credentials object.  
