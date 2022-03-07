@@ -40,10 +40,10 @@ class State{
 
 ```XML
 <state>
-<state>Alabama</state>
-<slug>alabama</slug>
-<code>AL</code>
-<nickname>Yellowhammer State</nickname>
+    <state>Alabama</state>
+    <slug>alabama</slug>
+    <code>AL</code>
+    <nickname>Yellowhammer State</nickname>
 ```
 
 Here's an example of creating a Persister to read an XML file.  The method uses the Serializer class to read the information stored within the XML file, and stores the information in a Credentials object.  
