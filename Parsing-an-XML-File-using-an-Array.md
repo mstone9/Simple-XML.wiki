@@ -127,3 +127,26 @@ class State{
 }
 ```
 In order to further explain this, I will zoom in on one state from the array.  If you look in the XML file, you can find the state of Alabama.  Within the state of Alabama, there are various elements within, including its date of admission to the union, its capital city, and its population.  One State Object array stores all elements within the Alabama element.  The parcer then looks at the next state (Alaska), finds its elements, and stores that in the array.  Once the parcer reaches the end of the XML file, it no longer creates variables inside of the array.  Once the final state's elements are stored in the array, the main line prints out the array.
+```XML
+<state>
+        <state>Alabama</state>
+        <slug>alabama</slug>
+        <code>AL</code>
+        <nickname>Yellowhammer State</nickname>
+        <website>http://www.alabama.gov</website>
+        <admission_date>1819-12-14</admission_date>
+        <admission_number>22</admission_number>
+        <capital_city>Montgomery</capital_city>
+        <capital_url>http://www.montgomeryal.gov</capital_url>
+        <population>4833722</population>
+        <population_rank>23</population_rank>
+        <constitution_url>http://alisondb.legislature.state.al.us/alison/default.aspx</constitution_url>
+        <state_flag_url>https://cdn.civil.services/us-states/flags/alabama-large.png</state_flag_url>
+        <state_seal_url>https://cdn.civil.services/us-states/seals/alabama-large.png</state_seal_url>
+        <map_image_url>https://cdn.civil.services/us-states/maps/alabama-large.png</map_image_url>
+        <landscape_background_url>https://cdn.civil.services/us-states/backgrounds/1280x720/landscape/alabama.jpg</landscape_background_url>
+        <skyline_background_url>https://cdn.civil.services/us-states/backgrounds/1280x720/skyline/alabama.jpg</skyline_background_url>
+        <twitter_url>https://twitter.com/alabamagov</twitter_url>
+        <facebook_url>https://www.facebook.com/alabamagov</facebook_url>
+    </state>
+```
